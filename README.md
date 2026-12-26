@@ -1,1 +1,2 @@
 # nongkai40b
+hi 👋
